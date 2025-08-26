@@ -1,0 +1,37 @@
+.generic-table {
+  transition: all ease 0.5s !important;
+}
+
+.command-buttons {
+  width: 20%;
+  white-space: nowrap;
+}
+
+.command-buttons button {
+  background-color: #8e563b !important;
+  margin: 2px;
+  color: #f7f7f7;
+  width: 48%;
+}
+
+.command-buttons button:hover {
+  color: #8e563b;
+  background-color: #f7f7f7 !important;
+}
+
+.table-img{
+  height: 10%;
+  width: 20%;
+}
+
+.image-cell{
+  width: 30%;
+}
+
+.generic-table td {
+  width: auto; /* Let content decide the size */
+}
+
+.generic-table td:nth-child(7) {
+  width: 10%; /* Let content decide the size */
+}
